@@ -8,6 +8,7 @@ return {
   NormalFloat  = { fg = p.fg, bg = p.bg },
   FloatBorder  = { fg = p.fg, bg = p.bg },
   CursorLine   = { bg = p.gray2 },
+  ColorColumn  = { bg = p.gray2 },
   Visual       = { bg = p.gray3 },
   Search       = { fg = p.bg, bg = p.orange },
   IncSearch    = { fg = p.bg, bg = p.orange },
