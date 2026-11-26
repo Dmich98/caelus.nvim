@@ -5,7 +5,7 @@ local r = require("caelus.palette")
 return {
   -- Variables
   ["@variable"]              = { fg   = r.fg },
-  ["@variable.parameter"]    = { link = "@variable" },
+  ["@variable.parameter"]    = { fg   = r.orange },
   ["@variable.builtin"]      = { fg   = r.blue },
   ["@variable.member"]       = { fg   = r.blue },
   ["@property"]              = { fg   = r.blue },
@@ -46,7 +46,7 @@ return {
   -- Punctuation
   ["@punctuation"]           = { fg   = r.gray9 },
   ["@punctuation.delimiter"] = { link = "@punctuation" },
-  ["@punctuation.bracket"]   = { link = "@punctuation" },
+  ["@punctuation.bracket"]   = { fg   = r.red },
   ["@punctuation.special"]   = { link = "@punctuation" },
 
   -- Other
