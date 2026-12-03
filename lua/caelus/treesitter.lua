@@ -46,7 +46,7 @@ return {
   -- Punctuation
   ["@punctuation"]           = { fg   = r.gray9 },
   ["@punctuation.delimiter"] = { link = "@punctuation" },
-  ["@punctuation.bracket"]   = { fg   = r.red },
+  ["@punctuation.bracket"]   = { fg   = r.gray7 },
   ["@punctuation.special"]   = { link = "@punctuation" },
 
   -- Other
